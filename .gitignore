@@ -39,3 +39,6 @@ storybook-static
 # Python bytecode cache
 __pycache__/
 *.pyc
+
+# MHC reference PDFs, fetched by scripts/fetch-references.sh
+docs/references/mhc/*.pdf

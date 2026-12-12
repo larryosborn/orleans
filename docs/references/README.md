@@ -7,12 +7,17 @@ are not crawled by the sync worker.
 Run `scripts/fetch-references.sh` from the repo root to download the PDFs
 into [`mhc/`](mhc/). It skips files that are already there.
 
+The MHC site (sec.state.ma.us) uses Imperva bot protection, so scripted
+downloads are often blocked. When that happens the script lists each URL and
+where to save it. Download those files in a browser, put them at the paths
+shown, and run the script again to confirm.
+
 ## MHC survey reports (in `mhc/`)
 
-| File                          | Title                                                                                                       | Date                        | Source                                                                                              |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------------- |
-| `mhc/cape-and-islands.pdf`    | _Historic and Archaeological Resources of Cape Cod and the Islands: A Framework for Preservation Decisions_ | Aug 1986 (PDF reprint 2007) | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/regional-reports/capeandislands.pdf> |
-| `mhc/orleans-town-report.pdf` | _MHC Reconnaissance Survey Town Report: Orleans_                                                            | 1984                        | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/orl.pdf>                |
+| File                          | Title                                                                                                       | Date                        | Source                                                                                                       |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| `mhc/cape-and-islands.pdf`    | _Historic and Archaeological Resources of Cape Cod and the Islands: A Framework for Preservation Decisions_ | Aug 1986 (PDF reprint 2007) | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/regional-reports/archives/capeandislands.pdf> |
+| `mhc/orleans-town-report.pdf` | _MHC Reconnaissance Survey Town Report: Orleans_                                                            | 1984                        | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/archives/orl.pdf>                |
 
 The regional report was written by the MHC State Survey Team under survey
 director James W. Bradley. The town report covers Orleans in more detail, with
