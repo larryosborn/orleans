@@ -9,10 +9,10 @@ into [`mhc/`](mhc/). It skips files that are already there.
 
 ## MHC survey reports (in `mhc/`)
 
-| File                         | Title                                                                                          | Date                             | Source                                                                                                    |
-| ---------------------------- | ---------------------------------------------------------------------------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| `mhc/cape-and-islands.pdf`   | _Historic and Archaeological Resources of Cape Cod and the Islands: A Framework for Preservation Decisions_ | Aug 1986 (PDF reprint 2007)      | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/regional-reports/capeandislands.pdf> |
-| `mhc/orleans-town-report.pdf` | _MHC Reconnaissance Survey Town Report: Orleans_                                               | 1984                             | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/orl.pdf>                |
+| File                          | Title                                                                                                       | Date                        | Source                                                                                              |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------- | --------------------------- | --------------------------------------------------------------------------------------------------- |
+| `mhc/cape-and-islands.pdf`    | _Historic and Archaeological Resources of Cape Cod and the Islands: A Framework for Preservation Decisions_ | Aug 1986 (PDF reprint 2007) | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/regional-reports/capeandislands.pdf> |
+| `mhc/orleans-town-report.pdf` | _MHC Reconnaissance Survey Town Report: Orleans_                                                            | 1984                        | <https://www.sec.state.ma.us/divisions/mhc/preservation/survey/town-reports/orl.pdf>                |
 
 The regional report was written by the MHC State Survey Team under survey
 director James W. Bradley. The town report covers Orleans in more detail, with
@@ -42,3 +42,9 @@ pages, so they are linked here rather than copied.
 No Heritage Landscape Inventory report from the state Department of
 Conservation and Recreation has been found for Orleans. Neighboring towns
 such as Brewster, Chatham and Eastham have one on mass.gov.
+
+## Local area notes
+
+- [`south-orleans.md`](south-orleans.md): Quanset Road, Portanimicut Road and
+  Arey's Pond. Covers the Potanumicut reservation, the known archaeological
+  sites, place names, conservation land and ponds, with sources.
