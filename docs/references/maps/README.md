@@ -71,7 +71,7 @@ map is a census of who lived where in 1880.
 - Small unlabeled ponds between the village and Portanimicutt are the chain
   around today's Quanset Road: Twinings, Sarah's, Meadow Bog and the Quanset
   ponds.
-- Along the Harwich line: more Rogers, Higgins, Long, Robbins and Eldridge
+- Along the Harwich line: more Rogers, Higgins, Long, Robbins and Eldridge houses.
 - **D. Sparrow** and **Miss M. Sparrow** live by the pond south of the
   village center. Pilgrim Lake was formerly called "Dean Sparrow's Pond"
   (see [`../south-orleans/pond-names.md`](../south-orleans/pond-names.md));
