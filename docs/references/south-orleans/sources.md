@@ -108,6 +108,8 @@ These weren't found online in full.
   "Potanumaquut or Old Ship Harbor" entrance.
 - Dunford and O'Brien, _Secrets in the Sand: The Archaeology of Cape Cod_
   (1997).
-- The 1795 map of Eastham, and Simeon Deyo's 1890 map of Cape Cod.
+- The 1795 map of Eastham, the 1831 Hales _Plan of the Towns of Eastham and
+  Orleans_ (Massachusetts Archives map no. 1838), and Simeon Deyo's 1890 map
+  of Cape Cod. The 1880 Walker map is in [`../maps/`](../maps/).
 - The PAL technical report (2026) and MHC site files: restricted, but the
   Orleans Historical Commission may share with a qualified researcher.

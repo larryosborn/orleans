@@ -53,3 +53,5 @@ such as Brewster, Chatham and Eastham have one on mass.gov.
 - [`south-orleans/`](south-orleans/): Quanset Road, Portanimicut Road and
   Arey's Pond. The Potanumicut reservation, archaeological sites, place names
   and local history, conservation land, ponds and Pleasant Bay, with sources.
+- [`maps/`](maps/): historic maps, starting with the 1880 Walker atlas plate
+  of Orleans.

@@ -4,14 +4,16 @@ Notes on the area around Quanset Road, Portanimicut Road and Forest Way in
 South Orleans, at the head of Pleasant Bay. Compiled in December 2026 from the
 MHC town report in [`../mhc/`](../mhc/) and public sources on the web.
 
-| Page                                 | What's in it                                                                                    |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------- |
-| [potanumicut.md](potanumicut.md)     | The Native village and reservation, 1640s–1820, with a timeline and the people named in records |
-| [archaeology.md](archaeology.md)     | Recorded sites (Hayward's, Peck, Namequoit Point, Coburn) and what is known about them          |
-| [places.md](places.md)               | Place names, Kendrick, the _Sparrow-Hawk_, Camp Quanset, Sipson Island, 20th century            |
-| [conservation.md](conservation.md)   | Town and Orleans Conservation Trust land, with acreage, dates and prices                        |
-| [ponds-and-bay.md](ponds-and-bay.md) | The Quanset ponds, Meadow Bog Pond, the wellfield, and Pleasant Bay's inlets                    |
-| [sources.md](sources.md)             | Every source used, plus books and maps worth tracking down                                      |
+| Page                                 | What's in it                                                                                     |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| [potanumicut.md](potanumicut.md)     | The Native village and reservation, 1640s–1820, with a timeline and the people named in records  |
+| [archaeology.md](archaeology.md)     | Recorded sites (Hayward's, Peck, Namequoit Point, Coburn) and what is known about them           |
+| [places.md](places.md)               | Place names, Kendrick, the _Sparrow-Hawk_, Camp Quanset, Sipson Island, 20th century             |
+| [conservation.md](conservation.md)   | Town and Orleans Conservation Trust land, with acreage, dates and prices                         |
+| [ponds-and-bay.md](ponds-and-bay.md) | The Quanset ponds, Meadow Bog Pond, the wellfield, and Pleasant Bay's inlets                     |
+| [pond-names.md](pond-names.md)       | Where the pond names come from: Twinings, Uncle Israel's, Sarah's, Arey's, Pilgrim Lake and more |
+| [../maps/](../maps/)                 | The 1880 Walker map of Orleans, and what to look for on it                                       |
+| [sources.md](sources.md)             | Every source used, plus books and maps worth tracking down                                       |
 
 ## The short version
 
