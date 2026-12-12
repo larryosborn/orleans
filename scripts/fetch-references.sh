@@ -8,11 +8,12 @@ set -euo pipefail
 dest="$(cd "$(dirname "$0")/.." && pwd)/docs/references/mhc"
 base="https://www.sec.state.ma.us/divisions/mhc/preservation/survey"
 mkdir -p "$dest"
+manual=()
 
 # local file name | source path under $base
 files=(
-	"cape-and-islands.pdf|regional-reports/capeandislands.pdf"
-	"orleans-town-report.pdf|town-reports/orl.pdf"
+	"cape-and-islands.pdf|regional-reports/archives/capeandislands.pdf"
+	"orleans-town-report.pdf|town-reports/archives/orl.pdf"
 )
 
 for entry in "${files[@]}"; do
@@ -24,14 +25,24 @@ for entry in "${files[@]}"; do
 		continue
 	fi
 	echo "fetch $name"
-	curl -fSL --retry 3 --max-time 300 -o "$out.part" "$base/$path"
-	# Confirm it is a PDF before keeping it.
-	if [[ "$(head -c 4 "$out.part")" != "%PDF" ]]; then
-		echo "error: $name is not a PDF" >&2
+	# sec.state.ma.us sits behind Imperva bot protection, which answers scripted
+	# clients with a cookie-redirect loop or a JS challenge page. Treat any
+	# non-PDF result as "download it by hand" rather than a hard error.
+	if curl -fsSL --max-redirs 5 --max-time 300 -o "$out.part" "$base/$path" &&
+		[[ "$(head -c 4 "$out.part" 2>/dev/null)" == "%PDF" ]]; then
+		mv "$out.part" "$out"
+	else
 		rm -f "$out.part"
-		exit 1
+		manual+=("$base/$path  ->  $out")
 	fi
-	mv "$out.part" "$out"
 done
+
+if ((${#manual[@]})); then
+	echo >&2
+	echo "The MHC site blocked the scripted download (bot protection)." >&2
+	echo "Open each URL in a browser and save it to the path shown:" >&2
+	printf '  %s\n' "${manual[@]}" >&2
+	exit 1
+fi
 
 echo "done: $dest"
