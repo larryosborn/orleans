@@ -50,6 +50,6 @@ such as Brewster, Chatham and Eastham have one on mass.gov.
 
 ## Local area notes
 
-- [`south-orleans.md`](south-orleans.md): Quanset Road, Portanimicut Road and
-  Arey's Pond. Covers the Potanumicut reservation, the known archaeological
-  sites, place names, conservation land and ponds, with sources.
+- [`south-orleans/`](south-orleans/): Quanset Road, Portanimicut Road and
+  Arey's Pond. The Potanumicut reservation, archaeological sites, place names
+  and local history, conservation land, ponds and Pleasant Bay, with sources.
